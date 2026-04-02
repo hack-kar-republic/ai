@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "46ef68bfd28dad12",
+    "type": "split",
+    "children": [
+      {
+        "id": "776f901c17241d1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b6dcc18765d4fd0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_templates/Template, Daily Note.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Template, Daily Note"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9ce895b92fe5cf82",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb640cf9ab76b1d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f18ffceb80af50fa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "78e6a9d2e1bddfd8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "ECM",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2a0d69f05105a76f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "394c13385b9d7798",
+    "type": "split",
+    "children": [
+      {
+        "id": "751877c45c2d7ccc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc0de8352ad9948e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "TimeLine/2025/08-August/2025-08-12-Tuesday.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2025-08-12-Tuesday"
+            }
+          },
+          {
+            "id": "e9c093d28f40c44f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "TimeLine/2025/08-August/2025-08-12-Tuesday.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2025-08-12-Tuesday"
+            }
+          },
+          {
+            "id": "2b93c1d19ceda626",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3336750631a609a1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "TimeLine/2025/08-August/2025-08-12-Tuesday.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2025-08-12-Tuesday"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "3b6dcc18765d4fd0",
+  "lastOpenFiles": [
+    "_templates/Template, Daily Note 1.md",
+    "_templates/Template, Daily Note.md",
+    "_templates/Template, Task.md",
+    "_templates/Template, Resource.md",
+    "_templates/Template, Project.md",
+    "_templates/Template, Area.md",
+    "_moc/Projects.md",
+    "_moc/Home.md",
+    "01-Dailies/2025/04-April/2025-04-04-Friday.md",
+    "01-Dailies/2026/04-April/2026-04-02-Thursday.md",
+    "01-Dailies/2026/04-April",
+    "01-Dailies/2026/03-March/2026-03-25-Wednesday.md",
+    "01-Dailies/2025/12-December/Dec 19 Build readiness.md",
+    "01-Dailies/2026/03-March/2026-03-27-Friday.md",
+    "01-Dailies/2026/03-March/2026-03-24-Tuesday.md",
+    "01-Dailies/2026/03-March/2026-03-20-Friday.md",
+    "01-Dailies/2026/03-March/2026-03-18-Wednesday.md",
+    "01-Dailies/2026/03-March/2026-03-11-Wednesday.md",
+    "01-Dailies/2026/03-March/2026-03-12-Thursday.md",
+    "01-Dailies/2026/03-March/2026-03-16-Monday.md",
+    "01-Dailies/2026/01-January/2026-01-14-Wednesday.md",
+    "01-Dailies/2026/01-January/2026-01-13-Tuesday.md",
+    "01-Dailies/2025/12-December/2025-12-24-Wednesday.md",
+    "01-Dailies/2025/12-December/2025-12-22-Monday.md",
+    "01-Dailies/2025/07-July/2025-07-03-Thursday.md",
+    "01-Dailies/2025/07-July/2025-07-02-Wednesday.md",
+    "01-Dailies/2025/06-June/2025-06-26-Thursday.md",
+    "Untitled 4.base",
+    "20-Projects/Agentic/Claude",
+    "20-Projects/Agentic",
+    "01-Dailies/2026/03-March",
+    "Untitled 3.base",
+    "Untitled.canvas",
+    "Untitled 2.base",
+    "Untitled 1.base",
+    "01-Dailies/2026/02-February",
+    "01-Dailies/2026/01-January",
+    "_canvas/Pipelines.canvas",
+    "_canvas/Learning Board.canvas",
+    "Untitled 2.canvas"
+  ]
+}
